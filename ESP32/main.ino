@@ -99,6 +99,8 @@ void setup() {
 void loop() {
   server.handleClient();
 
+  // Necessário aplicar a biblioteca de cálculo "heartRate.h"
+  // Valores não representam nada, são apenas para fins de testes
   long irValue = particleSensor.getIR();
   if (irValue > 50000) {
     batimentoCardioco = 60 + (irValue % 40); 
