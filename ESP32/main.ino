@@ -65,7 +65,7 @@ void setup() {
   Serial.println(ssid);
   WiFi.mode(WIFI_STA);
   WiFi.begin(ssid, password);
-  WiFi.setTxPower(WIFI_POWER_8_5dBm); // Estabiliza o Wi-Fi do C3 Mini
+  WiFi.setTxPower(WIFI_POWER_8_5dBm); // Estabiliza o Wi-Fi do ESP32 C3 Mini reduzindo a potência dele
 
   while (WiFi.status() != WL_CONNECTED) {
     delay(500);
